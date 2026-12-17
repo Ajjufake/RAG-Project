@@ -1,0 +1,9 @@
+#Virtual enivornment
+env/
+
+#secret API key
+.env
+
+#python cache files
+pycache__/
+__
